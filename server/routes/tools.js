@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const prisma = require('../prisma.config');
+const prisma = require('../prismaClient');
 
 // GET /tools - Fetch all tools
 router.get('/tools', async (req, res) => {
