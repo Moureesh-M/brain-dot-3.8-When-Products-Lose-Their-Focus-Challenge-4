@@ -40,4 +40,4 @@ For every major bug you find, document:
 - **Fix**: Changed the key to `tool.id`.
 
 ## 3. Improvements
-Made the state flow predictable by keeping server data as the source of truth and using immutable React updates. Also documented the actual MVP so the scope is explicit.
+Made the state flow predictable by keeping server data as the source of truth and using immutable React updates. Also documented the actual MVP so the scope is explicit. On the server, Prisma was aligned to a compatible version and dotenv loading was added so the app can read the local database URL from `server/.env`.
